@@ -45,3 +45,31 @@ static string sha512(string sHashContent)
 ``` c++
 filesystem(const std::string& filePath)
 ```
+``` c++
+bool file_exists(const std::string sFilePath)
+```
+> Checks if file sFilePath exists.
+``` c++
+bool file_create(std::string sFilePath)
+```
+> Will create an empty file.
+``` c++
+bool append(std::string format, ...)
+```
+> Appends text to a file.
+``` c++
+bool clean()
+```
+> Will clean a file of its contents.
+``` c++
+bool write(string format, ...)
+```
+> Will write to a file.
+``` c++
+string read()
+```
+> Will read the contents of a file.
+``` c++
+void replace(std::string& source, const std::string& from, const std::string& to)
+```
+> Will replace text in a file.
